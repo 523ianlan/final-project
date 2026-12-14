@@ -1,0 +1,13 @@
+seed,method,paper_architecture,measured_architecture,paper_parameters,measured_parameters,paper_accuracy,measured_accuracy,difference_pp,reproduction_status
+123,Dense,784-500-300-10,784-500-300-10,545810,545810,0.984,0.984,0.0,Alternative solver + assumptions; not exact replication
+123,E1,185-261-165-10,193-244-270-10,93436,116196,0.984,0.9808,-0.31999999999999806,Alternative solver + assumptions; not exact replication
+123,E2,146-193-122-10,146-197-222-10,53269,75145,0.982,0.9808,-0.11999999999999789,Alternative solver + assumptions; not exact replication
+123,E3,61-76-45-10,59-89-84-10,8637,13750,0.945,0.9647,1.970000000000005,Alternative solver + assumptions; not exact replication
+2026,Dense,784-500-300-10,784-500-300-10,545810,545810,0.984,0.9839,-0.009999999999998899,Alternative solver + assumptions; not exact replication
+2026,E1,185-261-165-10,191-247-274-10,93436,118126,0.984,0.9815,-0.24999999999999467,Alternative solver + assumptions; not exact replication
+2026,E2,146-193-122-10,144-193-228-10,53269,74507,0.982,0.9797,-0.22999999999999687,Alternative solver + assumptions; not exact replication
+2026,E3,61-76-45-10,59-86-84-10,8637,13318,0.945,0.9643,1.9300000000000095,Alternative solver + assumptions; not exact replication
+42,Dense,784-500-300-10,784-500-300-10,545810,545810,0.984,0.9846,0.060000000000004494,Alternative solver + assumptions; not exact replication
+42,E1,185-261-165-10,194-254-269-10,93436,120825,0.984,0.9812,-0.28000000000000247,Alternative solver + assumptions; not exact replication
+42,E2,146-193-122-10,146-199-221-10,53269,75673,0.982,0.98,-0.20000000000000018,Alternative solver + assumptions; not exact replication
+42,E3,61-76-45-10,62-85-87-10,8637,13717,0.945,0.9673,2.2300000000000098,Alternative solver + assumptions; not exact replication

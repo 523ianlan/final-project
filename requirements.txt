@@ -1,0 +1,12 @@
+# Use CUDA 12.8 wheels for RTX 5090. Existing verified environment is preferred.
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.9.1
+PyYAML==6.0.3
+pytest==9.1.1
+tabulate==0.9.0
+python-docx==1.2.0
+python-pptx==1.0.2

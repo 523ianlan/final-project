@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.niclab.ac.cn/assets/pdf/2025-Dynamic%20Filter%20Pruning%20Via%20Unified%20Importance%20and%20Redundancy.pdf",
+    "path": "references/paper2/paper.pdf",
+    "status": "downloaded",
+    "sha256": "ca1c18f153c191ee3f62e8fba167f46c43c0e843442fa1c87d795ff8655d5fe3"
+  },
+  {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0167865525001667-mmc1.pdf",
+    "path": "references/paper1/supplement.pdf",
+    "status": "UNAVAILABLE",
+    "error": "403 Client Error: Forbidden for url: https://ars.els-cdn.com/content/image/1-s2.0-S0167865525001667-mmc1.pdf"
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0167865525001667",
+    "path": "references/paper1/article.html",
+    "status": "UNAVAILABLE",
+    "error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S0167865525001667"
+  }
+]

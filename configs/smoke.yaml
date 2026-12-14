@@ -1,0 +1,23 @@
+runtime:
+  seeds: [42]
+baseline:
+  epochs: 1
+calibration:
+  num_samples: 128
+entropic:
+  max_iterations: 4
+  inner_iterations: 30
+  groups: [E1]
+  original_finetuning_epochs: 2
+dynamic:
+  rounds: 2
+matched:
+  budgets: [E1]
+  epochs_per_round: 1
+  optimizer_reset_every_epochs: 1
+robustness:
+  noise_seeds: [1001]
+evaluation:
+  latency:
+    warmup: 3
+    repetitions: 10

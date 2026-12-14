@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "train": "117e1007677ee516334ce55908cd535c8e48b9169818eddbb84aba025851b311",
+    "validation": "6b890176925f8a2ba62b1c6ab42cd1bdff032c13fc781c087ab9a49f1d25b99b",
+    "calibration": "bbb5f4b569dfb20392fef0af7b817e3941de75c7c03e04a84c537fe6353e365e"
+  },
+  "train": 50000,
+  "validation": 10000,
+  "test": 10000,
+  "calibration": 3000,
+  "calibration_source": "train",
+  "split_seed": 2026
+}

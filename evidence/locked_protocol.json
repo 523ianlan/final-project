@@ -1,0 +1,147 @@
+{
+  "project": {
+    "name": "entropic_dynamic_pruning",
+    "output_dir": "results",
+    "checkpoint_dir": "checkpoints"
+  },
+  "runtime": {
+    "device": "cuda",
+    "dtype": "float32",
+    "solver_dtype": "float64",
+    "deterministic": true,
+    "num_workers": 0,
+    "cpu_threads": 4,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "total_budget_minutes": 180
+  },
+  "dataset": {
+    "root": "data",
+    "split_seed": 2026,
+    "train_size": 50000,
+    "validation_size": 10000,
+    "test_size": 10000,
+    "preprocessing": "raw_pixels_divide_255_ASSUMED"
+  },
+  "model": {
+    "architecture": [
+      784,
+      500,
+      300,
+      10
+    ],
+    "activation": "relu_ASSUMED"
+  },
+  "baseline": {
+    "epochs": 20,
+    "batch_size": 50,
+    "learning_rate": 0.001,
+    "step_size": 7,
+    "gamma": 0.5
+  },
+  "calibration": {
+    "num_samples": 3000,
+    "seed": 2026
+  },
+  "entropic": {
+    "backend": "Entropic-AlternativeSolver",
+    "threshold": 1e-08,
+    "tolerance": 0.001,
+    "max_iterations": 501,
+    "inner_iterations": 200,
+    "inner_tolerance": 1e-10,
+    "log_floor": 1e-12,
+    "per_layer_budget_seconds": 300,
+    "configurations": {
+      "E1": {
+        "epsilon_w": -0.0005,
+        "epsilon_l2": 0.0005
+      },
+      "E2": {
+        "epsilon_w": -0.001,
+        "epsilon_l2": 0.001
+      },
+      "E3": {
+        "epsilon_w": -0.01,
+        "epsilon_l2": 0.01
+      }
+    },
+    "original_finetuning_epochs": 8
+  },
+  "dynamic": {
+    "rounds": 4,
+    "alpha_start": 0.8,
+    "alpha_end": 0.2,
+    "beta_start": 0.3,
+    "beta_end": 0.7,
+    "gamma": 0.05,
+    "absolute_correlation": false,
+    "epsilon": 1e-12,
+    "fallback": false
+  },
+  "matched": {
+    "budgets": [
+      "E1",
+      "E2"
+    ],
+    "epochs_per_round": 2,
+    "learning_rate": 0.001,
+    "batch_size": 50,
+    "optimizer_reset_every_epochs": 2,
+    "static_alpha": 0.5,
+    "static_beta": 0.5,
+    "methods": [
+      "l1_only",
+      "pearson_only",
+      "static_fusion",
+      "dynamic_schedule",
+      "dynamic_feedback"
+    ]
+  },
+  "robustness": {
+    "sigmas": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "noise_seeds": [
+      1001,
+      1002,
+      1003
+    ]
+  },
+  "evaluation": {
+    "batch_size": 1000,
+    "latency": {
+      "devices": [
+        "cpu",
+        "cuda"
+      ],
+      "batch_sizes": [
+        1,
+        128
+      ],
+      "warmup": 30,
+      "repetitions": 200,
+      "cpu_threads": 1
+    }
+  },
+  "report": {
+    "language": "zh-TW",
+    "dpi": 300,
+    "formats": [
+      "png",
+      "svg"
+    ]
+  },
+  "mode": "final",
+  "profile": "formal",
+  "config_hash": "1e1ed5e801cc206c287d0b9c44abc72434aca1e7647fb710efa29f37afe1e44f",
+  "code_hash": "855a38c0dd502ec9524bbc3acd54385095670680e1fbbbeed0e60bfb9462e937",
+  "selected_budget": null,
+  "selected_method": null
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "original_zip_sha256": "f1be1f6f366b976b30bc0b82eade3c08a4fe762d9d1eca43b5b623c8c1a9dff2",
+  "original_checks": 4471,
+  "original_failed": 0,
+  "run_roles": 48,
+  "distinct_trained_hashes": 42,
+  "solver_checks": 27,
+  "raw_prediction_conditions": 510,
+  "original_figures": 16,
+  "new_figures": 3,
+  "office_pages": [
+    19,
+    19
+  ],
+  "pdf_table_checks": 10,
+  "limitations": [
+    "Alternative solver",
+    "Original FT assumed",
+    "Three seeds",
+    "GPU synchronized wall time"
+  ]
+}

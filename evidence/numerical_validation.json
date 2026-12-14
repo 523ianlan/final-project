@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "profile": "final",
+  "model_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "test_images": 10000,
+  "replayed_conditions": 510,
+  "classification_decisions": 5100000,
+  "mismatched_classes": 0,
+  "max_cross_entropy_error": 1.3790130615198848e-07,
+  "source": "Raw IDX and independent PyTorch functional forward. Same CUDA device."
+}

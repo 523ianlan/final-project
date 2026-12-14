@@ -1,0 +1,9 @@
+[project]
+name = "entropic-dynamic-pruning"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["torch", "torchvision", "numpy", "scipy", "pandas", "matplotlib", "PyYAML", "pytest", "python-docx", "python-pptx", "tabulate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

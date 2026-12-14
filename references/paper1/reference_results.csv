@@ -1,0 +1,5 @@
+method,architecture,parameters,accuracy_before,accuracy_after,source_type
+Dense,784-500-300-10,545810,0.984,0.984,Literature reference
+E1,185-261-165-10,93436,0.979,0.984,Literature reference
+E2,146-193-122-10,53269,0.973,0.982,Literature reference
+E3,61-76-45-10,8637,0.892,0.945,Literature reference
